@@ -5,7 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="zendo20.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
+ <style>
+  
+
+    swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
 <body>
     <nav class="navigation">
         <div class="menu">
@@ -20,10 +45,115 @@
             <div class="menu-center">
                 <img src="https://zandokh.com/images/ZANDO-NEW-LOGO-2025.png" alt="">
             </div>
-            <div class="menu-right">right</div>
+            <div class="menu-right">
+                <ul>
+                    <li class="Serch">
+                        <div>
+                      <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                        <input placeholder="Serch...." type="text">
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-bell"></i>
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-heart"></i>
+                    </li>
+                      
+                     <li><i class="fa-solid fa-bag-shopping"></i></li>
+                    <li>login</li>
+                    <li>register</li>
+                </ul>
+            </div>
 
         </div>
 
     </nav>
+    <nav class="navigation">
+
+    </nav>
+    <div class="container-width slid">
+
+  <swiper-container 
+  class="mySwiper" 
+  pagination="true"
+    pagination-clickable="true" 
+   navigation="true"
+    space-between="10"
+    centered-slides="true"
+     autoplay-delay="2500" 
+     autoplay-disable-on-interaction="false">
+         <swiper-slide>
+        <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/October/70OFFPB_Main%20(2160x1066).jpg" 
+        alt="">
+        <div class="btn-slid">
+            <button>shop men</button>
+            <button>shop women</button>
+        </div>
+    </swiper-slide>
+    <swiper-slide>
+        <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/October/Zando%20app%20banner.jpg" 
+        alt="">
+        <div class="btn-slid">
+            <button style="border: black solid 3px ;">shop now</button>
+        </div>
+    </swiper-slide>
+    <swiper-slide>
+        <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/September/50OFF_Main%20(2160x1066).jpg" 
+        alt="">
+        <div class="btn-slid">
+            <button>shop men</button>
+            <button>shop women</button>
+        </div>
+    </swiper-slide>
+
+
+  </swiper-container>
+    </div>
+    <div class="brand container-width">
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/ZandoNoBorder.jpg" alt="">
+        </div>
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/Ten11NoBorder.jpg" alt="">
+        </div>
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/RoutineNoBorder.jpg" alt="">
+        </div>
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/GatoniNoBorder.jpg" alt="">
+        </div>
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/logo/361/361NoBorder.jpg" alt="">
+        </div>
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/SisburmaTextNoBorder.jpg" alt="">
+        </div>
+        <div class="items-brand">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Brand%20ICON/Update%20sep/PomeloTextNoBorder.jpg" alt="">
+        </div>
+
+    </div>
+    <div class="style container-width">
+        <div class="item-style">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/lifestify.jpg" alt="">
+        </div>
+        <div class="item-style">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/SportLife.jpg" alt="">
+        </div>
+        <div class="item-style">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Update%20Sep/Smart%20Casual.jpg" alt="">
+        </div>
+    </div>
+
+    <div class="container-width life-style">
+        <div class="life-style-box">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/Tops.jpg" alt="">
+        </div>
+        <div class="life-style-box">
+            <img src="https://zandokh.com/image/catalog/banner/2025/ZANDO/Category%20lifestyle,%20sportlife,%20smartcasual/Oct/Bottoms.jpg" alt="">
+        </div>
+    </div>
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
 </body>
 </html>

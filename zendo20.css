@@ -8,7 +8,7 @@ html{
 }
 body{
     font-size: 1.8rem;
-    background-color: rgb(200, 206, 211);
+    /* background-color: #eee; */
 }
 ul{
     list-style: none;
@@ -17,26 +17,47 @@ ul{
     width: 100%;
     height: auto;
     margin: auto;
-    background-color: blue;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: whitesmoke;
+    backdrop-filter: blur(10px);
+    /* background-color: blue; */
+    box-shadow: rgb(37, 34, 34) 0px 1px 4px;
+    background-color: rgb(244, 247, 249);
+}
+.container-width{
+    width: 86%;
+    margin: auto;
+}
+.slid{
+    background-color: red;
 }
 .menu{
     margin: auto;
     width: 88%;
     height: 100%;
-    background-color: red;
+    /* background-color: red; */
     display: flex;
 }
 .menu-left{
     width: 30%;
-    background-color: aqua;
+    /* background-color: aqua; */
 }
 .menu-center{
     width: 30%;
-    background-color: blanchedalmond;
+    /* background-color: blanchedalmond; */
+    
+    display: flex;
+    justify-content: end;
+    padding: 0 3rem;
+    align-items: center;
 }
 .menu-right{
     width: 40%;
-    background-color: blueviolet;
+    /* background-color: blueviolet; */
+    display: flex;
+    justify-content: end;
 }
 .menu-left ul{
     display: flex;
@@ -44,5 +65,123 @@ ul{
 }
 .menu-left ul li{
     padding: 15px 10px;
-    background-color: bisque;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+.menu-center img{
+    height: 30px;
+}
+.menu-left li:hover{
+    cursor: pointer;
+    background-color: rgb(137, 143, 143);
+}
+.menu-right ul{
+    height: 100%;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.serch{
+    height: 100%;
+    width: 200px;
+    padding: 0.8rem 0;
+}
+.serch div{
+    height: 100%;
+    border: solid 1px black;
+    border-radius: 0.5rem;
+    display: flex;
+}
+.serch div span{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    padding: 0 1rem;
+}
+.serch div input{
+    width: 80%;
+    border: none;
+    background-color: transparent;
+}
+.serch div input:focus{
+    outline: none;
+}
+.menu-right ul li i{
+    font-size: 2.2rem;
+}
+.menu-right ul li:not(:first-child):hover{
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    background-color: rgb(162, 172, 169);
+}
+.slid{
+    height: 630px;
+    background-color: blue;
+}
+.btn-slid{
+    position: absolute;
+    bottom: 10%;
+    gap: 30px;
+    display: flex;
+}
+.btn-slid button{
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: white 2px solid;
+    background-color: transparent;
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+.btn-slid button:hover{
+    transform: translateY(-10px);
+    background-color: transparent;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+.brand{
+    height: 180px;
+    /* background-color: blue; */
+    display: flex;
+}
+.items-brand{
+    height: 100%;
+    width: 14.28%;
+    background-color: red;
+}
+.items-brand img{
+    width: 100%;
+    height: 100%;
+}
+.style{
+    height: 600px;
+    display: flex;
+    gap: 2%;
+    /* background-color: aqua; */
+}
+.item-style{
+    width: 32%;
+    height: 100%;
+}
+.item-style img{
+    width: 100%;
+    height: 100%;
+}
+.life-style{
+    display: flex;
+    height: 650px;
+    /* background-color: red; */
+    gap: 2%;
+    margin-top: 20px;
+}
+.life-style-box{
+    width: 49%;
+    height: 100%;
+    background-color: blue;
+}
+.life-style-box img{
+    height: 100%;
+    width: 100%;
 }
